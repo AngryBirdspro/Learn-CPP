@@ -1,8 +1,7 @@
 #include <iostream>
-#include <math.h>
+#include <cmath>
 // Input/Output Manipulate LIBRARY
 #include <iomanip>
-
 using namespace std;
 
 int main()
@@ -14,7 +13,7 @@ int main()
     int DEGORRAD;
     int decimalPlaces;
 
-    cout << 
+    cout <<
 "Pick a choice:\n\
 1: square root a number\n\
 2: cube root a number\n\
@@ -315,7 +314,7 @@ Your choice (which number): \n\
                         cin.ignore(1000000, '\n');
                         cout << "Invalid input, get your eyes checked." << endl;
                         return 1;
-                    }   
+                    }
                     cout << "Sine " << x << " (DEG) is " << sin(x * (M_PI / 180)) << "." << endl;
                     break;
                 case 2:
@@ -327,7 +326,7 @@ Your choice (which number): \n\
                         cin.ignore(1000000, '\n');
                         cout << "Invalid input, get your eyes checked." << endl;
                         return 1;
-                    }   
+                    }
                     cout << "Sine " << x << " (RAD) is " << sin(x) << "." << endl;
                     break;
                 default:
@@ -360,7 +359,7 @@ Your choice (which number): \n\
                         cin.ignore(1000000, '\n');
                         cout << "Invalid input, get your eyes checked." << endl;
                         return 1;
-                    }   
+                    }
                     cout << "Cosine " << x << " (DEG) is " << cos(x * (M_PI / 180)) << "." << endl;
                     break;
                 case 2:
@@ -372,7 +371,7 @@ Your choice (which number): \n\
                         cin.ignore(1000000, '\n');
                         cout << "Invalid input, get your eyes checked." << endl;
                         return 1;
-                    }   
+                    }
                     cout << "Cosine " << x << " (RAD) is " << cos(x) << "." << endl;
                     break;
                 default:
@@ -405,7 +404,7 @@ Your choice (which number): \n\
                         cin.ignore(1000000, '\n');
                         cout << "Invalid input, get your eyes checked" << endl;
                         return 1;
-                    }   
+                    }
                     cout << "Tangent " << x << " (DEG) is " << tan(x * (M_PI / 180)) << "." << endl;
                     break;
                 case 2:
@@ -417,7 +416,7 @@ Your choice (which number): \n\
                         cin.ignore(1000000, '\n');
                         cout << "Invalid input, get your eyes checked." << endl;
                         return 1;
-                    }   
+                    }
                     cout << "Tangent " << x << " (RAD) is " << tan(x) << "." << endl;
                     break;
                 default:
@@ -462,7 +461,7 @@ Your choice (which number): \n\
                         cin.ignore(1000000, '\n');
                         cout << "Invalid input, get your eyes checked." << endl;
                         return 1;
-                    }   
+                    }
                     cout << "Inverse sine " << x << " (RAD) is " << asin(x) << "." << endl;
                     break;
                 default:
@@ -495,7 +494,7 @@ Your choice (which number): \n\
                         cin.ignore(1000000, '\n');
                         cout << "Invalid input, get your eyes checked." << endl;
                         return 1;
-                    }   
+                    }
                     cout << "Inverse cosine " << x << " (DEG) is " << acos(x * (M_PI / 180)) << "." << endl;
                     break;
                 case 2:
@@ -507,7 +506,7 @@ Your choice (which number): \n\
                         cin.ignore(1000000, '\n');
                         cout << "Invalid input, get your eyes checked." << endl;
                         return 1;
-                    }   
+                    }
                     cout << "Inverse cosine " << x << " (RAD) is " << acos(x) << "." << endl;
                     break;
                 default:
@@ -540,7 +539,7 @@ Your choice (which number): \n\
                         cin.ignore(1000000, '\n');
                         cout << "Invalid input, get your eyes checked." << endl;
                         return 1;
-                    }   
+                    }
                     cout << "Inverse tangent " << x << " (DEG) is " << atan(x * (M_PI / 180)) << "." << endl;
                     break;
                 case 2:
@@ -552,7 +551,7 @@ Your choice (which number): \n\
                         cin.ignore(1000000, '\n');
                         cout << "Invalid input, get your eyes checked." << endl;
                         return 1;
-                    }   
+                    }
                     cout << "Inverse tangent " << x << " (RAD) is " << atan(x) << "." << endl;
                     break;
                 default:
@@ -597,7 +596,7 @@ Your choice (which number): \n\
                 cin.ignore(1000000, '\n');
                 cout << "Invalid input, get your eyes checked." << endl;
                 return 1;
-            }   
+            }
             cout << "Hyperbolic sine " << x << " is " << sinh(x) << "." << endl;
             break;
 
@@ -611,7 +610,7 @@ Your choice (which number): \n\
                 cin.ignore(1000000, '\n');
                 cout << "Invalid input, get your eyes checked." << endl;
                 return 1;
-            }   
+            }
             cout << "Hyperbolic cosine " << x << " is " << cosh(x) << "." << endl;
             break;
 
@@ -625,7 +624,7 @@ Your choice (which number): \n\
                 cin.ignore(1000000, '\n');
                 cout << "Invalid input, get your eyes checked." << endl;
                 return 1;
-            }   
+            }
             cout << "Hyperbolic tangent " << x << " is " << tanh(x) << "." << endl;
             break;
 
@@ -639,7 +638,7 @@ Your choice (which number): \n\
                 cin.ignore(1000000, '\n');
                 cout << "Invalid input, get your eyes checked." << endl;
                 return 1;
-            }   
+            }
             cout << "Euler's number to the power of " << x << " is " << exp(x) << "." << endl;
             break;
 
@@ -653,7 +652,7 @@ Your choice (which number): \n\
                 cin.ignore(1000000, '\n');
                 cout << "Invalid input, get your eyes checked." << endl;
                 return 1;
-            }   
+            }
             cout << "2 to the power of " << x << " is " << exp2(x) << "." << endl;
             break;
 
@@ -676,7 +675,7 @@ Your choice (which number): \n\
                 cin.ignore(1000000, '\n');
                 cout << "Invalid input, get your eyes checked." << endl;
                 return 1;
-            }   
+            }
             cout << "Log base " << x << " " << y << " is " << log(y) / log(x) << endl;
             break;
 
@@ -690,10 +689,10 @@ Your choice (which number): \n\
                 cin.ignore(1000000, '\n');
                 cout << "Invalid input, get your eyes checked." << endl;
                 return 1;
-            }   
+            }
             cout << "Log base Euler's Number " << x << " is " << log(x) << "." << endl;
             break;
-        
+
         // log10(x)
         case 22:
             cout << "Enter number: ";
@@ -704,7 +703,7 @@ Your choice (which number): \n\
                 cin.ignore(1000000, '\n');
                 cout << "Invalid input, get your eyes checked." << endl;
                 return 1;
-            }   
+            }
             cout << "Log base 10 " << x << " is " << log10(x) << "." << endl;
             break;
 
@@ -718,7 +717,7 @@ Your choice (which number): \n\
                 cin.ignore(1000000, '\n');
                 cout << "Invalid input, get your eyes checked." << endl;
                 return 1;
-            }   
+            }
             cout << "Log base 2 " << x << " is " << log2(x) << "." << endl;
             break;
 
@@ -732,7 +731,7 @@ Your choice (which number): \n\
                 cin.ignore(1000000, '\n');
                 cout << "Invalid input, get your eyes checked." << endl;
                 return 1;
-            }   
+            }
             cout << "Log 1 + " << x << " is " << log1p(x) << "." << endl;
             break;
 
@@ -746,7 +745,7 @@ Your choice (which number): \n\
                 cin.ignore(1000000, '\n');
                 cout << "Invalid input, get your eyes checked." << endl;
                 return 1;
-            }   
+            }
             cout << "Euler's number to the power of " << x << " minus 1 is " << expm1(x) << "." << endl;
             break;
 
@@ -760,7 +759,7 @@ Your choice (which number): \n\
                 cin.ignore(1000000, '\n');
                 cout << "Invalid input, get your eyes checked." << endl;
                 return 1;
-            }   
+            }
             cout << x << " rounded up to the nearest integer is " << ceil(x) << "." << endl;
             break;
 
@@ -774,7 +773,7 @@ Your choice (which number): \n\
                 cin.ignore(1000000, '\n');
                 cout << "Invalid input, get your eyes checked." << endl;
                 return 1;
-            }   
+            }
             cout << x << " rounded down to the nearest integer is " << floor(x) << "." << endl;
             break;
 
@@ -788,7 +787,7 @@ Your choice (which number): \n\
                 cin.ignore(1000000, '\n');
                 cout << "Invalid input, get your eyes checked." << endl;
                 return 1;
-            }   
+            }
             cout << x << " rounded down to the nearest integer is " << round(x) << "." << endl;
             break;
 
@@ -802,7 +801,7 @@ Your choice (which number): \n\
                 cin.ignore(1000000, '\n');
                 cout << "Invalid input, get your eyes checked." << endl;
                 return 1;
-            }   
+            }
             cout << "The decimal place of " << x << " has been removed and is now " << trunc(x) << "." << endl;
             break;
 
@@ -817,7 +816,7 @@ Your choice (which number): \n\
                 cin.ignore(1000000, '\n');
                 cout << "Invalid input, get your eyes checked." << endl;
                 return 1;
-            }   
+            }
             cout << "Number: " << x << endl;
             cout << "Integer part: " << z << endl;
             cout << "Fractional part: " << y << endl;
@@ -833,7 +832,7 @@ Your choice (which number): \n\
                 cin.ignore(1000000, '\n');
                 cout << "Invalid input, get your eyes checked." << endl;
                 return 1;
-            }   
+            }
             cout << "Enter second number: ";
             cin >> y;
             if (cin.fail())
@@ -842,7 +841,7 @@ Your choice (which number): \n\
                 cin.ignore(1000000, '\n');
                 cout << "Invalid input, get your eyes checked." << endl;
                 return 1;
-            }   
+            }
             cout << "The postitive difference of " << x << " and " << y << " is " << fdim(x, y) << "." << endl;
             break;
 
@@ -856,7 +855,7 @@ Your choice (which number): \n\
                 cin.ignore(1000000, '\n');
                 cout << "Invalid input, get your eyes checked." << endl;
                 return 1;
-            }   
+            }
             cout << "Enter second number: ";
             cin >> y;
             if (cin.fail())
@@ -865,7 +864,7 @@ Your choice (which number): \n\
                 cin.ignore(1000000, '\n');
                 cout << "Invalid input, get your eyes checked." << endl;
                 return 1;
-            }   
+            }
             cout << "The larger number between " << x << " and " << y << " is " << fmax(x, y) << "." << endl;
             break;
 
@@ -879,7 +878,7 @@ Your choice (which number): \n\
                 cin.ignore(1000000, '\n');
                 cout << "Invalid input, get your eyes checked." << endl;
                 return 1;
-            }   
+            }
             cout << "Enter second number: ";
             cin >> y;
             if (cin.fail())
@@ -888,7 +887,7 @@ Your choice (which number): \n\
                 cin.ignore(1000000, '\n');
                 cout << "Invalid input, get your eyes checked." << endl;
                 return 1;
-            }   
+            }
             cout << "The smaller number between " << x << " and " << y << " is " << fmin(x, y) << "." << endl;
             break;
 
@@ -950,7 +949,7 @@ Your choice (which number): \n\
 
         // CHECK IF REAL NUMBER
         case 38:
-            cout << 
+            cout <<
 "Here are some things that could result in an impossible number, choose 1 to test:\n\
 1: Even number root negative number ((x % 2 = 0)√(-y))\n\
 2: log(x) if x ≤ 0\n\
@@ -971,7 +970,7 @@ Your choice (which number): \n\
                         cin.ignore(1000000, '\n');
                         cout << "Invalid input, get your eyes checked." << endl;
                         return 1;
-                    }   
+                    }
                     cout << "Enter root number: ";
                     cin >> y;
                     if (cin.fail())
@@ -1000,7 +999,7 @@ Your choice (which number): \n\
                         cin.ignore(1000000, '\n');
                         cout << "Invalid input, get your eyes checked." << endl;
                         return 1;
-                    }   
+                    }
                     cout << "Enter second number: ";
                     cin >> y;
                     if (cin.fail())
@@ -1059,7 +1058,7 @@ Your choice (which number): \n\
                         cout << "Inverted cosine " << x << " is " << acos(x) << ". What you just entered is a real number." << endl;
                     }
                     break;
-                
+
                 case 5:
                     cout << "Enter first number: ";
                     cin >> x;
@@ -1088,7 +1087,7 @@ Your choice (which number): \n\
                         cout << x << " to the power of " << y << " is " << pow(x, y) << " so it's a possible outcome." << endl;
                     }
                     break;
-                
+
                 case 6:
                     cout << "Enter first number: ";
                     cin >> x;
@@ -1129,7 +1128,7 @@ Your choice (which number): \n\
 
         // CHECK IF INFINITE
         case 39:
-            cout << 
+            cout <<
 "Here are 2 things that could result in an impossible number, choose 1 to test:\n\
 1: x / 0\n\
 2: DEG tan(90), tan(270), tan(810) and so on\n\
@@ -1146,7 +1145,7 @@ Your choice (which number): \n\
                         cin.ignore(1000000, '\n');
                         cout << "Invalid input, get your eyes checked." << endl;
                         return 1;
-                    }   
+                    }
                     cout << "Enter second number: ";
                     cin >> y;
                     if (cin.fail())
@@ -1175,10 +1174,10 @@ Your choice (which number): \n\
                         cin.ignore(1000000, '\n');
                         cout << "Invalid input, get your eyes checked." << endl;
                         return 1;
-                    }   
+                    }
                     cout << "Tangent " << x << " is " << tan(x * (M_PI / 180)) << "." << endl;
                     break;
-                
+
                 default:
                     cin.clear();
                     cin.ignore(1000000, '\n');
@@ -1189,7 +1188,7 @@ Your choice (which number): \n\
 
         // CHECK IF FINITE
         case 40:
-            cout << 
+            cout <<
 "Here are 2 things that could result in an impossible number, choose 1 to test:\n\
 1: x / 0\n\
 2: DEG tan(90), tan(270), tan(810) and so on\n\
@@ -1206,7 +1205,7 @@ Your choice (which number): \n\
                         cin.ignore(1000000, '\n');
                         cout << "Invalid input, get your eyes checked." << endl;
                         return 1;
-                    }   
+                    }
                     cout << "Enter second number: ";
                     cin >> y;
                     if (cin.fail())
@@ -1235,10 +1234,10 @@ Your choice (which number): \n\
                         cin.ignore(1000000, '\n');
                         cout << "Invalid input, get your eyes checked." << endl;
                         return 1;
-                    }   
+                    }
                     cout << "Tangent " << x << " is " << tan(x * (M_PI / 180)) << "." << endl;
                     break;
-                
+
                 default:
                     cin.clear();
                     cin.ignore(1000000, '\n');
@@ -1270,7 +1269,7 @@ Your choice (which number): \n\
 
         // CHECK IF NOT ZERO, DENORMAL, INFINITY OR IMPOSSIBLE NUMBER
         case 42:
-            cout << 
+            cout <<
 "Choose how you want to test if a number is not 0, infinity, or impossible:\n\
 1: Even number root negative number ((x % 2 = 0)√(-y))\n\
 2: log(x) if x ≤ 0\n\
@@ -1293,7 +1292,7 @@ Your choice (which number): \n\
                         cin.ignore(1000000, '\n');
                         cout << "Invalid input, get your eyes checked." << endl;
                         return 1;
-                    }   
+                    }
                     cout << "Enter root number: ";
                     cin >> y;
                     if (cin.fail())
@@ -1322,7 +1321,7 @@ Your choice (which number): \n\
                         cin.ignore(1000000, '\n');
                         cout << "Invalid input, get your eyes checked." << endl;
                         return 1;
-                    }   
+                    }
                     cout << "Enter second number: ";
                     cin >> y;
                     if (cin.fail())
@@ -1381,7 +1380,7 @@ Your choice (which number): \n\
                         cout << "Inverted cosine " << x << " is not a real number." << endl;
                     }
                     break;
-                
+
                 case 5:
                     cout << "Enter first number: ";
                     cin >> x;
@@ -1410,7 +1409,7 @@ Your choice (which number): \n\
                         cout << x << " to the power of " << y << " is not possible." << endl;
                     }
                     break;
-                
+
                 case 6:
                     cout << "Enter first number: ";
                     cin >> x;
@@ -1449,7 +1448,7 @@ Your choice (which number): \n\
                         cin.ignore(1000000, '\n');
                         cout << "Invalid input, get your eyes checked." << endl;
                         return 1;
-                    }   
+                    }
                     cout << "Enter second number: ";
                     cin >> y;
                     if (cin.fail())
@@ -1478,7 +1477,7 @@ Your choice (which number): \n\
                         cin.ignore(1000000, '\n');
                         cout << "Invalid input, get your eyes checked." << endl;
                         return 1;
-                    }   
+                    }
                     if (isnormal(tan(x * (M_PI / 180))))
                     {
                         cout << "Tangent " << x << " is " << tan(x * (M_PI / 180)) << " so its not infinity." << endl;
@@ -1531,7 +1530,7 @@ Your choice (which number): \n\
                     cin.ignore(1000000, '\n');
                     cout << "Invalid input, get your eyes checked." << endl;
                     return 1;
-                }  
+                }
             cout << fixed << setprecision(decimalPlaces) << (M_PI * 10) / 10.0 << endl;
             break;
 
@@ -1545,7 +1544,7 @@ Your choice (which number): \n\
                     cin.ignore(1000000, '\n');
                     cout << "Invalid input, get your eyes checked." << endl;
                     return 1;
-                }  
+                }
             cout << fixed << setprecision(decimalPlaces) << (M_E * 10) / 10.0 << endl;
             break;
 

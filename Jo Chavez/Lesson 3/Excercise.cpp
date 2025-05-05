@@ -3,9 +3,7 @@
 #include <string>
 #include <chrono>
 #include <thread>
-using namespace std;
-using namespace this_thread;
-using namespace chrono;
+using namespace std; using namespace chrono; using namespace this_thread;
 
 // Variables for introduction
 string name;

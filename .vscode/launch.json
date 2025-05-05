@@ -1,7 +1,8 @@
 {
+  "version": "0.2.0",
   "configurations": [
     {
-      "name": "C/C++: clang build and debug active file",
+      "name": "C++ Launch",
       "type": "cppdbg",
       "request": "launch",
       "program": "${fileDirname}/${fileBasenameNoExtension}",
@@ -11,7 +12,8 @@
       "environment": [],
       "externalConsole": false,
       "MIMode": "lldb",
-      "preLaunchTask": "C/C++: clang build active file"
+      "preLaunchTask": "C/C++: clang++ build active file",
+      "miDebuggerPath": "/usr/bin/lldb"
     },
     {
       "name": "C/C++ Runner: Debug Session",
@@ -21,6 +23,5 @@
       "cwd": ".",
       "program": "build/Debug/outDebug"
     }
-  ],
-  "version": "2.0.0"
+  ]
 }

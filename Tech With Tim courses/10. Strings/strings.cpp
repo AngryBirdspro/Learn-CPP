@@ -23,4 +23,6 @@ int main()
         str[strIndex] = 'a';
     }
     cout << str;
+
+    return 0;
 }

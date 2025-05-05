@@ -1,36 +1,32 @@
 {
-    "tasks": [
-        {
-            "type": "cppbuild",
-            "label": "C/C++: clang build active file (OpenGL & OpenAL)",
-            "command": "/usr/bin/clang++",
-            "args": [
-                "-fcolor-diagnostics",
-                "-fansi-escape-codes",
-                "-g",
-                "${file}",
-                "-o",
-                "${fileDirname}/${fileBasenameNoExtension}",
-                "-framework",
-                "OpenGL",
-                "-lopenal",
-                "-I",
-                "/opt/homebrew/include",
-                "-L",
-                "/opt/homebrew/lib"
-            ],
-            "options": {
-                "cwd": "${fileDirname}"
-            },
-            "problemMatcher": [
-                "$gcc"
-            ],
-            "group": {
-                "kind": "build",
-                "isDefault": true
-            },
-            "detail": "Task modified for OpenGL & OpenAL support."
-        }
-    ],
-    "version": "2.0.0"
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "C/C++: clang++ build active file",
+      "type": "shell",
+      "command": "clang++",
+      "args": [
+        "-std=c++23",
+        "-g",
+        "${file}",
+        "-o",
+        "${fileDirname}/${fileBasenameNoExtension}",
+        "-I/opt/homebrew/include",
+        "-I/opt/homebrew/Cellar/glm/0.9.9.8/include",
+        "-L/opt/homebrew/lib",
+        "-lvulkan", "-lglfw"
+],
+      "options": {
+        "cwd": "${fileDirname}"
+      },
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": [
+        "$gcc"
+      ],
+      "detail": "Task to build simple C++ files"
+    }
+  ]
 }

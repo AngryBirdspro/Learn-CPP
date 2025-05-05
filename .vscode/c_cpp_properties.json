@@ -3,15 +3,17 @@
     {
       "name": "macos-clang-arm64",
       "includePath": [
-        "${workspaceFolder}/**",
-        "/opt/homebrew/include",
-        "/System/Library/Frameworks/OpenGL.framework/Headers"
+        "${workspaceFolder}/glm",
+        "/opt/homebrew/include"
+],
+      "defines": [],
+      "macFrameworkPath": [
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks"
       ],
-      "compilerPath": "/usr/bin/clang",
-      "cStandard": "c17",
-      "cppStandard": "c++17",
-      "intelliSenseMode": "macos-clang-arm64",
-      "compilerArgs": []
+      "compilerPath": "/opt/homebrew/opt/llvm/bin/clang++",
+      "cStandard": "c23",
+      "cppStandard": "c++23",
+      "intelliSenseMode": "macos-clang-arm64"
     }
   ],
   "version": 4
