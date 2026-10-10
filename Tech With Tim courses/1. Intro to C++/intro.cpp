@@ -13,7 +13,7 @@ is an abreviation for "input/output stream"
 a namespace is a declarative region that provides a scope to the identifiers such as variables, functions ect. they are used to
 organize code and prevent name conflicts especially in large projects where different libraries might define the same identifiers
 
-The Standard Library in C++ is enclosed in the std namespace. This includes common functionalities like input/output (cin, cout), 
+The Standard Library in C++ is enclosed in the std namespace. This includes common functionalities like input/output (cin, cout),
 data structures (vector, string), algorithms and much more
 
 example of code without "using namespace std;":
@@ -25,7 +25,7 @@ int main()
 {
     cout << "Hello World!\n";
     cout << "I'm Tom!";
-    // A return statement is not required, but since it's being used here and this function type is an int, the returned value must 
+    // A return statement is not required, but since it's being used here and this function type is an int, the returned value must
     // be an integer (can be any value)
     return 0;
 }
